@@ -6,9 +6,17 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I am an experienced DevOps and Site Reliability Engineer with a strong
+          background in designing, deploying, and maintaining highly available
+          AWS cloud infrastructure for customer-facing platforms. My expertise
+          includes managing CI/CD pipelines, automating infrastructure with
+          Terraform, containerizing applications using Docker, and supporting
+          Kubernetes workloads. I have a proven track record in incident
+          management, root cause analysis, and optimizing system performance and
+          reliability, with hands-on experience in monitoring and observability
+          using Prometheus, Grafana, and AWS CloudWatch. I hold a degree in
+          Computer Science & Engineering from GIET University and hold multiple
+          AWS, Terraform, Docker, and Google Cloud certifications.
         </p>
       </div>
     </div>

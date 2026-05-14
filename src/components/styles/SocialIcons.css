@@ -43,13 +43,21 @@
   will-change: left, top;
   transition: transform 0.3s ease-out;
 }
-.resume-button {
+.right-action-buttons {
   position: absolute;
+  right: 40px;
+  bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
   z-index: 99;
+}
+
+.resume-button {
+  position: relative;
   display: flex;
   gap: 5px;
-  bottom: 40px;
-  right: 0;
   width: auto;
   text-wrap: nowrap;
   letter-spacing: 4px;
@@ -71,6 +79,28 @@ div.resume-button span {
   margin-top: -1px;
   display: flex;
   align-items: center;
+}
+.up-arrow-button {
+  position: relative;
+  right: -5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #5e5e5e;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.up-arrow-button:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-5px);
 }
 .check-line {
   position: fixed;
