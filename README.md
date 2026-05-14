@@ -1,6 +1,6 @@
-# My Portfolio Website - Overview 🚀
+# Aman Bastia — Portfolio Website 🚀
 
-This repository contains the open-source version of my personal portfolio website.  
+This repository contains the source code for my personal portfolio website.  
 Feel free to explore the code and use it for learning and inspiration.
 
 ---
@@ -15,11 +15,11 @@ Please do NOT:
 - Use this project for commercial/client work
 - Create tutorials or content using this exact project
 
-If you use parts of the code, you must provide proper credit linking back to the original repository.
+If you use parts of the code, you must provide proper credit linking back to this repository.
 
-Build your own version — don’t just copy.
+Build your own version — don't just copy.
 
-— Moncy Yohannan
+— Aman Bastia
 
 ---
 
