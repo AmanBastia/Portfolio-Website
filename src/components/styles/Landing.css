@@ -356,3 +356,12 @@ h2.landing-info-h2 {
     font-size: 75px;
   }
 }
+@media screen and (max-width: 767px) {
+  .landing-info {
+    bottom: 90px;
+  }
+  .character-model {
+    bottom: 20px;
+    height: 60vh;
+  }
+}

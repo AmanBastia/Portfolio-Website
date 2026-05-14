@@ -188,18 +188,28 @@
     gap: 20px;
   }
 }
-/* @media only screen and (max-width: 900px) {
+@media only screen and (max-width: 900px) {
   .work-image img {
-    max-height: 200px;
+    max-height: 180px;
   }
   .work-section h2 {
     font-size: 40px;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
+    margin-top: 50px;
   }
   .work-box {
+    width: 320px;
+    padding: 20px;
     gap: 20px;
   }
-} */
+  .work-flex {
+    margin-left: -20px;
+    padding-right: 30px;
+  }
+  .work-title h3 {
+    font-size: 30px;
+  }
+}
 @media only screen and (max-width: 1025px) {
   .work-container {
     align-content: normal;

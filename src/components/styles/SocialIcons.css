@@ -126,8 +126,18 @@ div.resume-button span {
     font-size: 20px;
     line-height: 20px;
   }
-  div.resume-button span {
+    div.resume-button span {
     font-size: 23px;
     margin-top: -1.5px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .right-action-buttons {
+    right: 20px;
+    bottom: 20px;
+  }
+  .resume-button {
+    transform: none;
+    font-size: 14px;
   }
 }

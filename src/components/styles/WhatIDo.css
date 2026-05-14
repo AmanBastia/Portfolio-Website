@@ -335,11 +335,11 @@
     justify-content: left;
   }
   .what-box:last-child {
-    height: 500px;
+    height: 600px;
   }
   .what-box {
     width: 500px;
-    max-width: calc(100% - 50px);
+    max-width: calc(100% - 30px);
     margin: auto;
   }
   .what-content {
@@ -347,7 +347,7 @@
   }
   .what-box-in {
     margin-left: 0px;
-    height: 450px;
+    height: 550px;
   }
   .what-content h5,
   .what-content-flex {
